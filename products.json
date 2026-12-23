@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Whey Protein Chocolate 2 kg",
+    "category": "Protein",
+    "price": 4500,
+    "stock": 10,
+    "brand": "Example Brand",
+    "bestseller": true,
+    "image": "https://example.com/whey.jpg"
+  },
+  {
+    "name": "Creatine Monohydrate 250 g",
+    "category": "Creatine",
+    "price": 900,
+    "stock": 25,
+    "brand": "",
+    "bestseller": false,
+    "image": ""
+  }
+]
